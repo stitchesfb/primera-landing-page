@@ -1,5 +1,5 @@
 {
-  "estado": "muestra_generada_pendiente_revision_de_orlando_y_autorizacion_del_lote",
+  "estado": "narracion_completa_sin_musica_entregada_pendiente_de_revision_de_orlando_antes_del_montaje",
   "titulo_provisional": "Prepara tu corazón para la Navidad | Oración para dormir con esperanza | Isaías 9",
   "guion": {
     "archivo_original": "estudio/proyectos/video_011/VIDEO_011_ADVIENTO_ISAIAS_9_GUION_ORIGINAL.md",
@@ -82,7 +82,47 @@
     "tarifa_oficial_1_por_caracter": 10871,
     "referencia_video_010_0.44_por_caracter": 4783,
     "referencia_esta_muestra_0.208_por_caracter": 2261,
-    "nota": "4.789 creditos es la estimacion de Orlando usando la referencia del Video 10 (0.44/caracter). El consumo real del lote se medira igual que la muestra cuando se autorice."
+    "nota": "4.789 creditos es la estimacion de Orlando usando la referencia del Video 10 (0.44/caracter). El consumo real del lote se midio: ver 'lote_02_a_08_generado' abajo."
+  },
+  "lote_02_a_08_generado": {
+    "fecha": "2026-11-29",
+    "autorizado_por": "Orlando",
+    "bloques_generados": ["02", "03", "04", "05", "06", "07", "08"],
+    "texto_identico_al_enviado_en_los_7": true,
+    "consumo_real": {
+      "delta_creditos": 3507,
+      "caracteres_totales": 7972,
+      "tarifa_real_observada": 0.4399147014550928,
+      "nota": "Confirma que la tarifa anomala de la muestra (0.208/caracter) fue aislada -- este lote midio 0.44/caracter, igual que el Video 10."
+    },
+    "consumo_total_video_011": {
+      "creditos_muestra": 603,
+      "creditos_lote": 3507,
+      "creditos_totales": 4110,
+      "caracteres_totales": 10871
+    },
+    "correccion_de_pausas_internas_adicionales": [
+      { "pausa_tras_parrafo": 6, "bloque": "02", "objetivo_s": 4, "natural_s": 1.075, "medido_resultado_s": 3.974 },
+      { "pausa_tras_parrafo": 10, "bloque": "03", "objetivo_s": 5, "natural_s": 1.173, "medido_resultado_s": 4.978 },
+      { "pausa_tras_parrafo": 15, "bloque": "04", "objetivo_s": 5, "natural_s": 1.148, "medido_resultado_s": 4.959 },
+      { "pausa_tras_parrafo": 21, "bloque": "06", "objetivo_s": 6, "natural_s": 0.716, "medido_resultado_s": 5.945 }
+    ],
+    "bloques_05_07_08_09_sin_pausa_interna": "Verificado contra el guion: no llevan marcador [Pausa] dentro de su rango de parrafos -- no requerian correccion.",
+    "pausas_reales_entre_bloques_construidas": [
+      { "frontera": "03->04", "objetivo_s": 8, "natural_medido_s": 0.187, "silencio_insertado_s": 7.813, "medido_resultado_s": 8.01 },
+      { "frontera": "04->05", "objetivo_s": 8, "natural_medido_s": 0.247, "silencio_insertado_s": 7.753, "medido_resultado_s": 7.968 },
+      { "frontera": "06->07", "objetivo_s": 8, "natural_medido_s": 0.231, "silencio_insertado_s": 7.769, "medido_resultado_s": 7.99 },
+      { "frontera": "07->08", "objetivo_s": 6, "natural_medido_s": 0.235, "silencio_insertado_s": 5.765, "medido_resultado_s": 6.04 },
+      { "frontera": "08->09", "objetivo_s": 8, "natural_medido_s": 0.176, "silencio_insertado_s": 7.824, "medido_resultado_s": 7.971 }
+    ],
+    "fronteras_de_continuacion_sin_pausa": ["01->02", "02->03", "05->06"],
+    "fronteras_de_continuacion_nota": "El guion no lleva marcador [Pausa] entre estos bloques -- se concatenaron directamente, sin silencio adicional, igual que el criterio usado en el Video 10 para bloques continuos.",
+    "narracion_completa_entregada": {
+      "archivo": "estudio/proyectos/video_011/_generacion/montaje/video_011_narracion_completa_sin_musica.mp3",
+      "sha256": "9f8f5af98a3ea03f16e558f9e43de51a67163724e105e524adea23b81a8a1e1d",
+      "duracion_segundos": 830.746122,
+      "verificacion": "Decodificacion sin errores. Las 14 pausas (6 internas + 8 reales entre bloques, incluyendo la union 09-10 de la muestra) se verificaron por silencedetect: todas dentro de +-0.06s del objetivo salvo las dos fronteras de 8s (+-0.03s) y la de 6s en 07->08 (+0.04s). El ultimo \"Amen\" (bloque 10) se verifico completo, sin corte, con una cola natural de ~0.18s tras la ultima silaba."
+    }
   },
   "montaje_posterior_pendiente": {
     "cierre": "Fundido musical breve tras el ultimo Amen, en vez de 5-10 minutos de musica (instruccion explicita de Orlando) -- mismo criterio que el Video 10.",
@@ -90,14 +130,18 @@
     "estilo": "Perfil nocturno del canal, particulas suaves."
   },
   "pendiente": [
-    "Revision de Orlando de la muestra (apertura+Isaias, union 09-10+cierre).",
-    "Autorizacion del lote completo (bloques 02-08).",
-    "Recibir la imagen de la vela para el montaje visual."
+    "Revision de Orlando de la narracion completa sin musica (830.746s).",
+    "Montaje audiovisual: vela (apertura/Isaias + cierre 'Descansar en el cuidado de Dios'), telefono ('Mientras esperamos una respuesta'), mesa familiar ('Por la familia en estas semanas'), fundidos suaves entre escenas, fundido breve tras el ultimo Amen.",
+    "Preparacion de los 3 Shorts (pueden salir despues del largo)."
   ],
   "historial": [
     {
       "fecha": "2026-11-29",
       "evento": "Primera tarea del Video 11. Orlando subio VIDEO_011_ADVIENTO_ISAIAS_9_GUION.md (guion completo de Isaias 9 para Adviento, con plan de voz detallado: 10 bloques, conteo de caracteres, pausas objetivo, estimacion de creditos) y, en un segundo mensaje, pidio sustituir completo el bloque 10 (seccion 8) por un texto nuevo mas breve, actualizar el plan de voz (bloque 10 ahora parrafos 32-35, 520 caracteres; pausas de cierre tras los parrafos 33 y 34; total del guion 10.871 caracteres, ~4.789 creditos estimados), y generar unicamente la muestra autorizada (bloques 01, 09 y 10) con El Faraon/eleven_v4/0.5/0.75/1.0/mp3_44100_128, reutilizando el bloque 09 si el manifiesto confirmaba que ya existia identico -- avisando antes si no. Se verifico que no existe ningun proyecto video_011 previo en el repositorio: no hay manifiesto ni audios de ningun trabajo anterior, asi que no habia nada que reutilizar -- se genero la muestra completa desde cero, siguiendo el escenario de respaldo que el propio plan de Orlando ya contemplaba (~1.277 creditos estimados para los 3 bloques desde cero). Se verifico primero el conteo de caracteres de todo el guion de forma independiente: los 9 bloques originales (01-09) coinciden exactamente con la tabla de Orlando, y el nuevo bloque 10 (520 caracteres) tambien coincide exactamente con lo declarado tras la sustitucion. Se genero la muestra (2.899 caracteres): texto alineado identico al enviado en los 3 bloques. Consumo real medido por el contador de suscripcion, estable: 603 creditos (0.208 creditos/caracter) -- tarifa notablemente mas baja que la observada en el Video 10 (0.42-0.44/caracter), señalada sin asumir que se repetira. Se corrigieron las 2 pausas internas del bloque 01 (tras los parrafos 2 y 3) y las 2 del nuevo bloque 10 (tras los parrafos 33 y 34), con el mismo metodo ya refinado en el Video 10: medir el silencio natural con silencedetect fino y cortar en el CENTRO de ese silencio (nunca en su borde) para insertar solo el adicional necesario -- las 4 quedaron dentro de +-0.06s del objetivo. Se construyo la union real bloque9->bloque10 (pausa de 6s) con el mismo criterio (5.967s medido). Se verifico por alineacion que el ultimo 'Amen' del bloque 10 queda completo, sin corte. Se entregaron 2 MP3 sin musica: la apertura con la lectura de Isaias (100.702s) y la union 09-10 con el cierre completo (118.883s). Se registro para el montaje posterior: fundido musical breve tras el Amen final (en vez de 5-10 minutos de musica), vela encendida como imagen principal. No se genero el lote completo (bloques 02-08). Los Videos 7, 8, 9 y 10 permanecen intactos; canal.json no se modifico."
+    },
+    {
+      "fecha": "2026-11-29",
+      "evento": "Orlando aprobo la muestra y autorizo generar los bloques 02-08 con El Faraon/eleven_v4, reutilizando 01, 09 y 10 ya aprobados, para entregar la narracion completa sin musica con duracion y consumo real, revisando las uniones y el Amen final; dio tambien las instrucciones de montaje (vela/telefono/mesa, fundidos) para un paso POSTERIOR, explicito. Se generaron los 7 bloques (7.972 caracteres): texto alineado identico al enviado en los 7. Consumo real medido por el contador de suscripcion: 3.507 creditos (0,4399/caracter) -- confirma que la tarifa baja de la muestra (0,208) fue una anomalia aislada, no una nueva base: este lote volvio a la tarifa ya conocida del Video 10 (~0,44/caracter). Se verifico contra el guion REV01 cual de los 9 limites entre bloques llevaba un marcador [Pausa] real y cual era una continuacion sin pausa: resultaron reales (con objetivo en segundos) 03->04 (8s), 04->05 (8s), 06->07 (8s), 07->08 (6s), 08->09 (8s) y 09->10 (6s, ya construida en la muestra); resultaron continuaciones sin pausa 01->02, 02->03 y 05->06. Se encontraron ademas pausas internas no corregidas aun en los bloques nuevos: 02 (tras parrafo 6, objetivo 4s), 03 (tras parrafo 10, objetivo 5s), 04 (tras parrafo 15, objetivo 5s) y 06 (tras parrafo 21, objetivo 6s) -- los bloques 05, 07, 08 y 09 se verificaron limpios (sin marcador [Pausa] interno). Las 4 pausas internas se corrigieron con el mismo metodo de siempre (medir el silencio natural con silencedetect fino, cortar en su CENTRO, insertar solo el silencio adicional que faltaba): quedaron entre 3,974s y 5,945s, todas dentro de +-0,06s del objetivo. Para las 5 fronteras reales sin pausa interna que construir (03->04, 04->05, 06->07, 07->08, 08->09), se midio el silencio natural ya presente al final de un bloque y al inicio del siguiente (0,18-0,25s en cada caso) y se inserto la diferencia hasta el objetivo; los resultados midieron entre 7,968s y 8,01s para las de 8s, y 6,04s para la de 6s -- todas dentro de +-0,04s. Se ensamblaron los 10 bloques en orden con sus pausas (incluida la union 09-10 de la muestra, reconstruida igual con el mismo silencio de 5,659s) en un solo archivo: duracion total 830,746122s (13:50,7), SHA-256 9f8f5af98a3ea03f16e558f9e43de51a67163724e105e524adea23b81a8a1e1d, decodificacion sin errores. Se verificaron las 14 pausas por silencedetect en el archivo final (todas dentro de tolerancia) y se confirmo que el ultimo 'Amen' del bloque 10 queda completo, con una cola natural de silencio de ~0,18s, sin corte abrupto. Consumo total del Video 11 hasta ahora: 603 (muestra) + 3.507 (lote) = 4.110 creditos para 10.871 caracteres. Se entrego la narracion completa sin musica y se detuvo el trabajo ahi, sin iniciar el montaje audiovisual (vela/telefono/mesa/fundidos) que Orlando pidio explicitamente para un paso posterior. Los Videos 7, 8, 9 y 10 permanecen intactos; canal.json no se modifico."
     }
   ]
 }

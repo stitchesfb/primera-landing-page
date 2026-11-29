@@ -1,0 +1,13 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "8mBRP99B2Ng2QwsJMFQl",
+  "voice_settings": {
+    "speed": 1,
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "output_format": "mp3_44100_128",
+  "text": "Quizá mañana vuelvan las listas, los planes y las prisas. Cuando tengas un momento de calma, recuerda lo que acabamos de leer. Isaías llamó Príncipe de Paz al niño anunciado. Al celebrar el nacimiento de Jesús, hacemos espacio para agradecer a Dios por habérnoslo dado. Esta noche, con una oración sencilla, ya puedes empezar.\n\nSeñor Jesús, gracias por venir a nosotros. Que en los próximos días recuerde tu nacimiento cuando prepare mi casa, cuando salude a alguien o cuando me siente a comer. Dame atención para encontrar a la persona que necesita un poco de mi tiempo. Ayúdame a escucharla con paciencia y a recibir con gratitud el cariño que otros me ofrecen.\n\nGracias por los ratos tranquilos que encontré hoy. Gracias por quien compartió conmigo algo que tenía. También te entrego el momento en que perdí la paciencia y la palabra que dije con prisa. Dame humildad para corregir lo que haga falta. Y cuando vuelva a recordar esta noche, ayúdame a acordarme también de la esperanza con que estoy orando.",
+  "previous_text": null,
+  "next_text": null
+}

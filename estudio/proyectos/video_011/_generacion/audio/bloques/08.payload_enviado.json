@@ -1,0 +1,13 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "8mBRP99B2Ng2QwsJMFQl",
+  "voice_settings": {
+    "speed": 1,
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "output_format": "mp3_44100_128",
+  "text": "Este año también pudo traer planes que no salieron. No hace falta esconderlos para dar gracias. Pon ante Dios lo que te sostuvo y también lo que todavía no entiendes. Si mañana tienes un rato tranquilo, toma un papel y escribe tres cosas de este año por las que quieres dar gracias. Guárdalo cerca del lugar donde oras. En las semanas que faltan para Navidad, cuando la espera se haga larga, léelo otra vez.\n\nSeñor, tú estuviste conmigo en los días buenos y en los días largos de este año. Lo que viví lo pongo ante ti. Lo que aprendí, guárdalo en mi corazón. Lo que todavía no entiendo, te lo entrego para que me ayudes a verlo con el tiempo. Y lo que espero para el año que viene, lo dejo también en tus manos. Si fuiste fiel hasta hoy, puedo confiar en ti mañana.",
+  "previous_text": null,
+  "next_text": null
+}

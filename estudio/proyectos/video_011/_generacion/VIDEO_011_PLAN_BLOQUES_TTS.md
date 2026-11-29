@@ -1,6 +1,6 @@
 # Video 11 — Plan de bloques TTS y muestra (Adviento, Isaías 9)
 
-**Estado:** muestra generada y entregada para revisión de Orlando. **No se ha generado el lote completo.**
+**Estado:** lote completo (02–08) generado, narración completa de los 10 bloques ensamblada y entregada sin música. **Pendiente de revisión de Orlando antes del montaje audiovisual.**
 **Fecha:** 2026-11-29
 **Guion fuente:** `VIDEO_011_ADVIENTO_ISAIAS_9_GUION_ORIGINAL.md` (tal como se subió) + sustitución del bloque 10 pedida en el mismo mensaje, aplicada en `VIDEO_011_ADVIENTO_ISAIAS_9_GUION_REV01.md`.
 
@@ -75,10 +75,53 @@ Sin música en ninguno de los dos, tal como se pidió.
 
 La cifra de **4.789 créditos** que Orlando estimó usa la referencia del Video 10 (0,44/carácter) — coincide con la fila intermedia de arriba. El consumo real del lote se medirá igual que la muestra cuando se autorice.
 
-## 5. Montaje posterior (para cuando se apruebe el lote)
+## 5. Lote completo (bloques 02–08), generado
 
-Por instrucción de Orlando: en vez de 5–10 minutos de música nocturna tras el último Amén, un **fundido musical breve** (mismo criterio que el Video 10). Imagen principal: la vela encendida en una habitación oscura (miniatura/escena pendiente de recibir). Perfil nocturno del canal, partículas suaves.
+Configuración idéntica a la muestra (El Faraón, `eleven_v4`, 0.5/0.75/1, `mp3_44100_128`). Texto alineado idéntico al enviado en los 7 bloques.
+
+**Consumo real medido (contador de suscripción): 3.507 créditos para 7.972 caracteres (0,4399/carácter).** Esto confirma que la tarifa baja de la muestra (0,208/carácter) fue una anomalía aislada: este lote volvió a la tarifa ya conocida del Video 10 (~0,44/carácter).
+
+**Consumo total del Video 11 hasta ahora: 603 (muestra) + 3.507 (lote) = 4.110 créditos, para 10.871 caracteres.**
+
+## 6. Mapa de pausas verificado contra el guion REV01
+
+Se revisó cada frontera entre bloques contra los marcadores `[Pausa de N segundos]` del guion para distinguir pausas reales de simples continuaciones:
+
+| Frontera | Tipo | Objetivo | Silencio natural medido | Silencio insertado | Resultado medido |
+|---|---|---:|---:|---:|---:|
+| 01→02 | continuación (sin marcador) | — | — | — | concatenación directa |
+| 02→03 | continuación (sin marcador) | — | — | — | concatenación directa |
+| 03→04 | real | 8 s | 0,187 s | 7,813 s | 8,01 s |
+| 04→05 | real | 8 s | 0,247 s | 7,753 s | 7,968 s |
+| 05→06 | continuación (sin marcador) | — | — | — | concatenación directa |
+| 06→07 | real | 8 s | 0,231 s | 7,769 s | 7,99 s |
+| 07→08 | real | 6 s | 0,235 s | 5,765 s | 6,04 s |
+| 08→09 | real | 8 s | 0,176 s | 7,824 s | 7,971 s |
+| 09→10 | real | 6 s | 0,341 s | 5,659 s | 5,967 s (de la muestra, reutilizada) |
+
+Además se encontraron y corrigieron 4 pausas internas no corregidas en el lote nuevo (mismo método: medir el silencio natural, cortar en su centro, insertar solo lo que falta):
+
+| Pausa | Ubicación | Objetivo | Silencio natural | Resultado medido |
+|---|---|---:|---:|---:|
+| Tras párrafo 6 | Bloque 02 | 4 s | 1,075 s | 3,974 s |
+| Tras párrafo 10 | Bloque 03 | 5 s | 1,173 s | 4,978 s |
+| Tras párrafo 15 | Bloque 04 | 5 s | 1,148 s | 4,959 s |
+| Tras párrafo 21 | Bloque 06 | 6 s | 0,716 s | 5,945 s |
+
+Los bloques 05, 07, 08 y 09 se verificaron limpios (sin marcador `[Pausa]` interno dentro de su rango de párrafos) — no requirieron corrección.
+
+## 7. Narración completa ensamblada (10 bloques, sin música)
+
+| Archivo | Duración | SHA-256 |
+|---|---:|---|
+| `montaje/video_011_narracion_completa_sin_musica.mp3` | 830,746122 s (13:50,7) | `9f8f5af98a3ea03f16e558f9e43de51a67163724e105e524adea23b81a8a1e1d` |
+
+Verificación: decodificación completa sin errores. Las 14 pausas (6 internas + 8 reales entre bloques, incluida la unión 09→10 de la muestra) se confirmaron por `silencedetect` en el archivo final, todas dentro de tolerancia. El último «Amén» (bloque 10) se verificó completo, con una cola natural de silencio de unos 0,18 s, sin corte abrupto.
+
+## 8. Montaje posterior (pendiente, pedido para después de esta revisión)
+
+Por instrucción de Orlando: vela encendida en la apertura y la lectura de Isaías; corte al teléfono en «Mientras esperamos una respuesta»; corte a la mesa familiar en «Por la familia en estas semanas»; vuelta a la vela en «Descansar en el cuidado de Dios»; fundidos suaves entre escenas; fundido musical breve tras el último «Amén» (en vez de 5–10 minutos de música). Perfil nocturno del canal, partículas suaves. Pendiente también: los 3 Shorts.
 
 ---
 
-**Me detengo aquí.** Falta que Orlando escuche la muestra y autorice el lote completo (bloques 02–08, más el montaje final de los 10 bloques con sus pausas).
+**Me detengo aquí.** Falta que Orlando escuche la narración completa sin música antes de iniciar el montaje audiovisual.

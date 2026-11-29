@@ -1,0 +1,13 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "8mBRP99B2Ng2QwsJMFQl",
+  "voice_settings": {
+    "speed": 1,
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "output_format": "mp3_44100_128",
+  "text": "Diciembre también es el último mes del año. Antes de seguir esperando lo que todavía no llega, vale la pena mirar atrás un momento. Recuerda cómo empezaste el año, allá en enero. Había algo que te preocupaba y que hoy ya no ocupa tu mente. Una cuenta que se pagó. Un trabajo que apareció a tiempo. Una conversación que salió mejor de lo que temías. Una puerta que se cerró y que, con el tiempo, entendiste.\n\nEl pueblo al que habló Isaías conocía bien los tiempos oscuros. Su esperanza se apoyaba en lo que Dios ya había hecho antes. Esta noche haz algo parecido. Busca en tu memoria una sola cosa de este año en la que Dios te sostuvo, aunque en ese momento no lo notaras. Nómbrala en voz baja, o solo en tu corazón.\n\nPadre, gracias por lo que hiciste en este año. Gracias por las veces que la ayuda llegó justo cuando la necesitaba. Gracias por las personas que pusiste en mi camino, algunas por mucho tiempo y otras solo por un día. Gracias por las oraciones que respondiste, y también por las que respondiste de una manera distinta a la que yo pedía. Hoy reconozco que no he caminado solo.",
+  "previous_text": null,
+  "next_text": null
+}
