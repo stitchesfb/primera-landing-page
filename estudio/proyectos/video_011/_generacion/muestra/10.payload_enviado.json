@@ -1,0 +1,13 @@
+{
+  "model_id": "eleven_v4",
+  "voice_id": "8mBRP99B2Ng2QwsJMFQl",
+  "voice_settings": {
+    "speed": 1,
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "output_format": "mp3_44100_128",
+  "text": "Ahora vamos a dejar en manos de Dios lo que podamos atender mañana. Por esta noche basta con haberle dicho lo que esperamos y darle gracias por Jesús.\n\nPadre, pongo ante ti esa respuesta que sigo esperando. También pongo la conversación que quedó pendiente. Dejo en tus manos el día que terminó.\n\nSi vuelvo a despertar y la preocupación regresa, ayúdame a volver a esta oración.\n\nSeñor, aquí estoy. Esta noche dejo en tus manos la respuesta que todavía espero. Jesús, Príncipe de Paz, acompáñame mientras descanso. Amén.",
+  "previous_text": null,
+  "next_text": null
+}

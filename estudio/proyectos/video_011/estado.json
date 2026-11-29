@@ -1,0 +1,103 @@
+{
+  "estado": "muestra_generada_pendiente_revision_de_orlando_y_autorizacion_del_lote",
+  "titulo_provisional": "Prepara tu corazón para la Navidad | Oración para dormir con esperanza | Isaías 9",
+  "guion": {
+    "archivo_original": "estudio/proyectos/video_011/VIDEO_011_ADVIENTO_ISAIAS_9_GUION_ORIGINAL.md",
+    "sha256_original": "b88af4ff8e3b8330cdcbd42548bd46b85da95e711c178b87c98bc1fef6810902",
+    "archivo_vigente": "estudio/proyectos/video_011/VIDEO_011_ADVIENTO_ISAIAS_9_GUION_REV01.md",
+    "estado": "Paquete aprobado por Orlando, con sustitucion completa del bloque 10 (seccion 8) pedida en el mismo mensaje. Verificado caracter por caracter: coincide con lo declarado."
+  },
+  "nota_alcance": "No existia ningun proyecto video_011 previo en el repositorio -- no hay bloques 'antiguos' que reutilizar (contrario a lo que asumia el plan de voz recibido). Se genero la muestra completa desde cero. Senalado explicitamente a Orlando antes de proceder.",
+  "configuracion_de_voz": {
+    "modelo": "eleven_v4",
+    "voice_id": "8mBRP99B2Ng2QwsJMFQl",
+    "ajustes": { "stability": 0.5, "similarity_boost": 0.75, "speed": 1 },
+    "formato_salida": "mp3_44100_128",
+    "nota": "Ya es la configuracion predeterminada de canal.json desde el Video 10 -- no es una excepcion de este video."
+  },
+  "plan_bloques_tts": {
+    "fecha": "2026-11-29",
+    "metodo": "Texto narrado extraido entre el encabezado de la seccion 1 y '## Texto para YouTube', excluyendo encabezados, marcadores entre corchetes y pausas. 38 parrafos narrados en el guion original. Verificado caracter por caracter contra la tabla de bloques que Orlando entrego: los 9 primeros bloques (01-09) coinciden exactamente.",
+    "total_bloques": 10,
+    "total_caracteres": 10871,
+    "bloques": [
+      { "bloque": "01", "parrafos": [1,4], "caracteres": 1371, "contenido": "Apertura + lectura de Isaias 9:2 y 9:6" },
+      { "bloque": "02", "parrafos": [5,8], "caracteres": 1139, "short": 1 },
+      { "bloque": "03", "parrafos": [9,12], "caracteres": 1159, "short": 2 },
+      { "bloque": "04", "parrafos": [13,17], "caracteres": 1421, "short": 3 },
+      { "bloque": "05", "parrafos": [18,20], "caracteres": 1275 },
+      { "bloque": "06", "parrafos": [21,23], "caracteres": 1120 },
+      { "bloque": "07", "parrafos": [24,26], "caracteres": 1092 },
+      { "bloque": "08", "parrafos": [27,28], "caracteres": 766 },
+      { "bloque": "09", "parrafos": [29,31], "caracteres": 1008 },
+      { "bloque": "10", "parrafos": [32,35], "caracteres": 520, "nota": "Sustituido por completo (pedido en el mismo mensaje de la revision) -- el bloque 10 original (parrafos 32-38, 589 caracteres) ya no es el texto vigente." }
+    ],
+    "pausas_objetivo": {
+      "entre_bloques_o_internas": "2->3s, 3->6s, 6->4s, 10->5s, 12->8s, 15->5s, 17->8s, 21->6s, 23->8s, 26->6s, 28->8s, 31->6s, 33->5s, 34->6s",
+      "nota_33_34": "Actualizadas tras la sustitucion del bloque 10: el guion original decia '33->5s, 35->6s' con la numeracion antigua de 7 parrafos; con el bloque 10 nuevo (4 parrafos: 32-35) las pausas de cierre caen tras los parrafos 33 y 34.",
+      "metodo": "Medir el silencio natural que deja el modelo (silencedetect fino) y cortar en el CENTRO de ese silencio -- nunca en su borde -- insertando solo el silencio adicional necesario para llegar al objetivo. Mismo metodo ya corregido y verificado en el Video 10."
+    },
+    "shorts": [
+      { "id": "short1", "parrafos": [5,6] },
+      { "id": "short2", "parrafos": [9,10] },
+      { "id": "short3", "parrafos": [14,15] }
+    ]
+  },
+  "muestra_generada": {
+    "fecha": "2026-11-29",
+    "autorizado_por": "Orlando",
+    "bloques_generados": ["01", "09", "10"],
+    "razon_generar_los_3": "No existia ningun bloque 'antiguo' que reutilizar (ver nota_alcance) -- se siguio el escenario de respaldo que el propio plan de Orlando anticipaba.",
+    "texto_identico_al_enviado_en_los_3": true,
+    "consumo_real": {
+      "antes": 17903,
+      "despues": 18506,
+      "estable": true,
+      "delta_creditos": 603,
+      "caracteres_totales": 2899,
+      "tarifa_real_observada": 0.208,
+      "nota": "Notablemente mas baja que la tarifa observada en el Video 10 (0.42-0.44/caracter) en varias mediciones independientes. Sin explicacion verificable para la diferencia -- reportado tal cual, sin asumir que se repetira en el lote completo."
+    },
+    "correccion_de_pausas_internas": [
+      { "pausa_tras_parrafo": 2, "bloque": "01", "objetivo_s": 3, "natural_s": 1.033, "medido_resultado_s": 3.049 },
+      { "pausa_tras_parrafo": 3, "bloque": "01", "objetivo_s": 6, "natural_s": 0.614, "medido_resultado_s": 5.939 },
+      { "pausa_tras_parrafo": 33, "bloque": "10", "objetivo_s": 5, "natural_s": 0.602, "medido_resultado_s": 5.050 },
+      { "pausa_tras_parrafo": 34, "bloque": "10", "objetivo_s": 6, "natural_s": 0.672, "medido_resultado_s": 5.957 }
+    ],
+    "union_09_10": {
+      "objetivo_s": 6,
+      "natural_s": 0.341,
+      "silencio_insertado_s": 5.659,
+      "medido_resultado_s": 5.967
+    },
+    "archivos_entregados": [
+      { "archivo": "estudio/proyectos/video_011/_generacion/muestra/video_011_muestra_apertura_isaias.mp3", "sha256": "cbecc24ca79fd7b7c020ea3eb6bf5dbe48678110ed70862ecfae5ebb8f8c2426", "duracion_segundos": 100.702041, "contenido": "Bloque 01 completo (apertura + lectura de Isaias), con sus 2 pausas internas corregidas" },
+      { "archivo": "estudio/proyectos/video_011/_generacion/muestra/video_011_muestra_union_09_10_cierre.mp3", "sha256": "50fc0c2bc0ae559faa67c315beaea177472db8c2433a04c110b45637fac0c426", "duracion_segundos": 118.883265, "contenido": "Bloque 09 + pausa real (6s) + bloque 10 nuevo (con sus 2 pausas internas corregidas), cierre completo con el ultimo Amen" }
+    ],
+    "verificacion_amen_final": "Confirmado por alineacion: el bloque 10 termina en '...acompañame mientras descanso. Amen.'. Sin corte abrupto verificado con silencedetect fino en los ultimos segundos.",
+    "archivo_resultado": "estudio/proyectos/video_011/_generacion/muestra/resultado_muestra.json"
+  },
+  "presupuesto_lote_completo": {
+    "caracteres": 10871,
+    "tarifa_oficial_1_por_caracter": 10871,
+    "referencia_video_010_0.44_por_caracter": 4783,
+    "referencia_esta_muestra_0.208_por_caracter": 2261,
+    "nota": "4.789 creditos es la estimacion de Orlando usando la referencia del Video 10 (0.44/caracter). El consumo real del lote se medira igual que la muestra cuando se autorice."
+  },
+  "montaje_posterior_pendiente": {
+    "cierre": "Fundido musical breve tras el ultimo Amen, en vez de 5-10 minutos de musica (instruccion explicita de Orlando) -- mismo criterio que el Video 10.",
+    "imagen_principal": "Una vela encendida en una habitacion oscura -- pendiente de recibir el archivo de imagen.",
+    "estilo": "Perfil nocturno del canal, particulas suaves."
+  },
+  "pendiente": [
+    "Revision de Orlando de la muestra (apertura+Isaias, union 09-10+cierre).",
+    "Autorizacion del lote completo (bloques 02-08).",
+    "Recibir la imagen de la vela para el montaje visual."
+  ],
+  "historial": [
+    {
+      "fecha": "2026-11-29",
+      "evento": "Primera tarea del Video 11. Orlando subio VIDEO_011_ADVIENTO_ISAIAS_9_GUION.md (guion completo de Isaias 9 para Adviento, con plan de voz detallado: 10 bloques, conteo de caracteres, pausas objetivo, estimacion de creditos) y, en un segundo mensaje, pidio sustituir completo el bloque 10 (seccion 8) por un texto nuevo mas breve, actualizar el plan de voz (bloque 10 ahora parrafos 32-35, 520 caracteres; pausas de cierre tras los parrafos 33 y 34; total del guion 10.871 caracteres, ~4.789 creditos estimados), y generar unicamente la muestra autorizada (bloques 01, 09 y 10) con El Faraon/eleven_v4/0.5/0.75/1.0/mp3_44100_128, reutilizando el bloque 09 si el manifiesto confirmaba que ya existia identico -- avisando antes si no. Se verifico que no existe ningun proyecto video_011 previo en el repositorio: no hay manifiesto ni audios de ningun trabajo anterior, asi que no habia nada que reutilizar -- se genero la muestra completa desde cero, siguiendo el escenario de respaldo que el propio plan de Orlando ya contemplaba (~1.277 creditos estimados para los 3 bloques desde cero). Se verifico primero el conteo de caracteres de todo el guion de forma independiente: los 9 bloques originales (01-09) coinciden exactamente con la tabla de Orlando, y el nuevo bloque 10 (520 caracteres) tambien coincide exactamente con lo declarado tras la sustitucion. Se genero la muestra (2.899 caracteres): texto alineado identico al enviado en los 3 bloques. Consumo real medido por el contador de suscripcion, estable: 603 creditos (0.208 creditos/caracter) -- tarifa notablemente mas baja que la observada en el Video 10 (0.42-0.44/caracter), señalada sin asumir que se repetira. Se corrigieron las 2 pausas internas del bloque 01 (tras los parrafos 2 y 3) y las 2 del nuevo bloque 10 (tras los parrafos 33 y 34), con el mismo metodo ya refinado en el Video 10: medir el silencio natural con silencedetect fino y cortar en el CENTRO de ese silencio (nunca en su borde) para insertar solo el adicional necesario -- las 4 quedaron dentro de +-0.06s del objetivo. Se construyo la union real bloque9->bloque10 (pausa de 6s) con el mismo criterio (5.967s medido). Se verifico por alineacion que el ultimo 'Amen' del bloque 10 queda completo, sin corte. Se entregaron 2 MP3 sin musica: la apertura con la lectura de Isaias (100.702s) y la union 09-10 con el cierre completo (118.883s). Se registro para el montaje posterior: fundido musical breve tras el Amen final (en vez de 5-10 minutos de musica), vela encendida como imagen principal. No se genero el lote completo (bloques 02-08). Los Videos 7, 8, 9 y 10 permanecen intactos; canal.json no se modifico."
+    }
+  ]
+}

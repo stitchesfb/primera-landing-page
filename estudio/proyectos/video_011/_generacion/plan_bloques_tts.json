@@ -1,0 +1,121 @@
+{
+  "fecha": "2026-11-29",
+  "metodo": "Texto narrado extraido entre el encabezado de la seccion 1 y '## Texto para YouTube', excluyendo encabezados, marcadores entre corchetes y pausas. 38 parrafos narrados en el guion original. Verificado caracter por caracter contra la tabla de bloques que Orlando entrego: los 9 primeros bloques (01-09) coinciden exactamente.",
+  "total_bloques": 10,
+  "total_caracteres": 10871,
+  "bloques": [
+    {
+      "bloque": "01",
+      "parrafos": [
+        1,
+        4
+      ],
+      "caracteres": 1371,
+      "contenido": "Apertura + lectura de Isaias 9:2 y 9:6"
+    },
+    {
+      "bloque": "02",
+      "parrafos": [
+        5,
+        8
+      ],
+      "caracteres": 1139,
+      "short": 1
+    },
+    {
+      "bloque": "03",
+      "parrafos": [
+        9,
+        12
+      ],
+      "caracteres": 1159,
+      "short": 2
+    },
+    {
+      "bloque": "04",
+      "parrafos": [
+        13,
+        17
+      ],
+      "caracteres": 1421,
+      "short": 3
+    },
+    {
+      "bloque": "05",
+      "parrafos": [
+        18,
+        20
+      ],
+      "caracteres": 1275
+    },
+    {
+      "bloque": "06",
+      "parrafos": [
+        21,
+        23
+      ],
+      "caracteres": 1120
+    },
+    {
+      "bloque": "07",
+      "parrafos": [
+        24,
+        26
+      ],
+      "caracteres": 1092
+    },
+    {
+      "bloque": "08",
+      "parrafos": [
+        27,
+        28
+      ],
+      "caracteres": 766
+    },
+    {
+      "bloque": "09",
+      "parrafos": [
+        29,
+        31
+      ],
+      "caracteres": 1008
+    },
+    {
+      "bloque": "10",
+      "parrafos": [
+        32,
+        35
+      ],
+      "caracteres": 520,
+      "nota": "Sustituido por completo (pedido en el mismo mensaje de la revision) -- el bloque 10 original (parrafos 32-38, 589 caracteres) ya no es el texto vigente."
+    }
+  ],
+  "pausas_objetivo": {
+    "entre_bloques_o_internas": "2->3s, 3->6s, 6->4s, 10->5s, 12->8s, 15->5s, 17->8s, 21->6s, 23->8s, 26->6s, 28->8s, 31->6s, 33->5s, 34->6s",
+    "nota_33_34": "Actualizadas tras la sustitucion del bloque 10: el guion original decia '33->5s, 35->6s' con la numeracion antigua de 7 parrafos; con el bloque 10 nuevo (4 parrafos: 32-35) las pausas de cierre caen tras los parrafos 33 y 34.",
+    "metodo": "Medir el silencio natural que deja el modelo (silencedetect fino) y cortar en el CENTRO de ese silencio -- nunca en su borde -- insertando solo el silencio adicional necesario para llegar al objetivo. Mismo metodo ya corregido y verificado en el Video 10."
+  },
+  "shorts": [
+    {
+      "id": "short1",
+      "parrafos": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "short2",
+      "parrafos": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "short3",
+      "parrafos": [
+        14,
+        15
+      ]
+    }
+  ]
+}
