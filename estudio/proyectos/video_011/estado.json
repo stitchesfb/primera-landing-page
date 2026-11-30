@@ -1,5 +1,5 @@
 {
-  "estado": "narracion_completa_sin_musica_entregada_pendiente_de_revision_de_orlando_antes_del_montaje",
+  "estado": "master_audiovisual_entregado_pendiente_de_revision_de_orlando",
   "titulo_provisional": "Prepara tu corazón para la Navidad | Oración para dormir con esperanza | Isaías 9",
   "guion": {
     "archivo_original": "estudio/proyectos/video_011/VIDEO_011_ADVIENTO_ISAIAS_9_GUION_ORIGINAL.md",
@@ -129,15 +129,52 @@
     "imagen_principal": "Una vela encendida en una habitacion oscura -- pendiente de recibir el archivo de imagen.",
     "estilo": "Perfil nocturno del canal, particulas suaves."
   },
+  "montaje_audiovisual": {
+    "fecha": "2026-11-30",
+    "autorizado_por": "Orlando",
+    "escenas": [
+      { "imagen": "E01_vela.webp", "entra_en_s": 0, "disparador": "Apertura" },
+      { "imagen": "E04_biblia_abierta.webp", "entra_en_s": 47.4599, "disparador": "«En Isaías, capítulo nueve, versículo dos, leemos...»" },
+      { "imagen": "E02_telefono.webp", "entra_en_s": 278.722, "disparador": "«Hay esperas que ocupan más espacio...» (inicio bloque 04, frontera real 03->04)" },
+      { "imagen": "E03_mesa_familiar.webp", "entra_en_s": 389.512, "disparador": "«Con diciembre llegan también los planes de familia» (inicio bloque 05, frontera real 04->05)" },
+      { "imagen": "E07_cuaderno_gratitud.webp", "entra_en_s": 569.022, "disparador": "«Diciembre también es el último mes del año» (inicio bloque 07, frontera real 06->07)" },
+      { "imagen": "E06_pesebre.webp", "entra_en_s": 724.683, "disparador": "«Al celebrar el nacimiento de Jesús...» (dentro del bloque 09, localizado por alineación)" },
+      { "imagen": "E05_habitacion_silencio.webp", "entra_en_s": 783.835, "disparador": "«Ahora vamos a dejar en manos de Dios...» (inicio bloque 10, frontera real 09->10)" },
+      { "imagen": "E01_vela.webp", "entra_en_s": 819.051, "disparador": "«Señor, aquí estoy» (oración final, tras la pausa interna del bloque 10)" }
+    ],
+    "nota_imagenes": "Las 4 imagenes nuevas (biblia, telefono ya existia de una tarea previa, mesa ya existia, cuaderno, pesebre, habitacion) se verificaron viendo el contenido real de cada archivo antes de nombrarlas -- no se asumio que el orden de los adjuntos coincidiera con el orden de las escenas.",
+    "fundidos": "Cruzados, 3.0s, formula acumulada ya usada en el Video 10 (offset_k = acumulado - F, acumulado += dur_k - F). Particulas (82/24s, preset nocturno) generadas UNA vez y superpuestas DESPUES de la cadena de fondo -- no se interrumpen en ninguna transicion.",
+    "musica": "touching_moment.mp3 (siguiente en la rotacion libre tras one_step_closer en el Video 9 y alone_with_my_thoughts en el Video 10). Sonoridad medida -17.0 LUFS (coincide con canal.json), ganancia aplicada +6.5dB. Ducking plano -23dB bajo voz y en interludios (regla del perfil nocturno, sin excepcion). Bucle con cruce de 4s: 7 vueltas en los 835.7s del video.",
+    "cierre": "Fundido musical breve de 4s tras el ultimo 'Amen', en vez de 5-10 minutos de musica (pedido explicito de Orlando desde la tarea de la muestra). El video se queda en la vela durante el fundido; no hay fundido visual a negro, igual que el criterio ya usado en los Videos 9 y 10 (el fundido es de la musica, no de la imagen). Verificado con volumedetect: de -27dB (con musica) a -42dB en los ultimos 2s.",
+    "duracion_total_s": 835.698594,
+    "nota_duracion": "830.698594s de narracion real decodificada (0.0475s menos que el valor de cabecera del mp3 por el desfase tipico de codificacion/decodificacion LAME -- no afecta a ningun punto de corte, medidos todos por decodificacion real) + 5.0s de cola para el fundido breve.",
+    "archivo_resultado": {
+      "archivo": "estudio/proyectos/video_011/_generacion/montaje/video_011_master.mp4",
+      "sha256": "77f87f2f0f23df7bd21bbe4b5fb0658ed70f9d6271b39be9f7a7df64cae3216c",
+      "duracion_segundos": 835.7,
+      "resolucion": "1920x1080",
+      "fps": 30,
+      "tamano_bytes": 73761073,
+      "verificacion": "Decodificacion completa sin errores. Estructura MP4 revisada con lib/mp4.mjs: moov antes que mdat (faststart), primer fotograma llave en la muestra 1. Las 8 entradas de escena verificadas por fotograma (capturas en cada una, fuera del tramo de cruce cuando caía dentro de uno) -- las 7 imagenes aparecen en el orden y el instante correctos. Amen final verificado completo (continuidad del mismo archivo de narracion ya verificado antes del montaje, sin recorte adicional)."
+    },
+    "srt": {
+      "archivo": "estudio/proyectos/video_011/_generacion/montaje/video_011.srt",
+      "cues": 194,
+      "metodo": "Mismo metodo del Video 10: offsets de cada bloque anclados a las pausas reales medidas por silencedetect sobre la narracion completa (no a duraciones nominales). Para los 6 bloques con pausas internas corregidas (01,02,03,04,06,10), las palabras posteriores al punto de corte se desplazaron por el mismo silencio adicional insertado ahi, calculado comparando la posicion medida de la pausa en el archivo corregido contra el inicio de la siguiente palabra en la alineacion original -- no se tomaron las cifras de muestra/estado.json al pie de la letra sin volver a medir. 0 solapes entre cues."
+    }
+  },
   "pendiente": [
-    "Revision de Orlando de la narracion completa sin musica (830.746s).",
-    "Montaje audiovisual: vela (apertura/Isaias + cierre 'Descansar en el cuidado de Dios'), telefono ('Mientras esperamos una respuesta'), mesa familiar ('Por la familia en estas semanas'), fundidos suaves entre escenas, fundido breve tras el ultimo Amen.",
+    "Revision de Orlando del master audiovisual completo (video_011_master.mp4).",
     "Preparacion de los 3 Shorts (pueden salir despues del largo)."
   ],
   "historial": [
     {
       "fecha": "2026-11-29",
       "evento": "Primera tarea del Video 11. Orlando subio VIDEO_011_ADVIENTO_ISAIAS_9_GUION.md (guion completo de Isaias 9 para Adviento, con plan de voz detallado: 10 bloques, conteo de caracteres, pausas objetivo, estimacion de creditos) y, en un segundo mensaje, pidio sustituir completo el bloque 10 (seccion 8) por un texto nuevo mas breve, actualizar el plan de voz (bloque 10 ahora parrafos 32-35, 520 caracteres; pausas de cierre tras los parrafos 33 y 34; total del guion 10.871 caracteres, ~4.789 creditos estimados), y generar unicamente la muestra autorizada (bloques 01, 09 y 10) con El Faraon/eleven_v4/0.5/0.75/1.0/mp3_44100_128, reutilizando el bloque 09 si el manifiesto confirmaba que ya existia identico -- avisando antes si no. Se verifico que no existe ningun proyecto video_011 previo en el repositorio: no hay manifiesto ni audios de ningun trabajo anterior, asi que no habia nada que reutilizar -- se genero la muestra completa desde cero, siguiendo el escenario de respaldo que el propio plan de Orlando ya contemplaba (~1.277 creditos estimados para los 3 bloques desde cero). Se verifico primero el conteo de caracteres de todo el guion de forma independiente: los 9 bloques originales (01-09) coinciden exactamente con la tabla de Orlando, y el nuevo bloque 10 (520 caracteres) tambien coincide exactamente con lo declarado tras la sustitucion. Se genero la muestra (2.899 caracteres): texto alineado identico al enviado en los 3 bloques. Consumo real medido por el contador de suscripcion, estable: 603 creditos (0.208 creditos/caracter) -- tarifa notablemente mas baja que la observada en el Video 10 (0.42-0.44/caracter), señalada sin asumir que se repetira. Se corrigieron las 2 pausas internas del bloque 01 (tras los parrafos 2 y 3) y las 2 del nuevo bloque 10 (tras los parrafos 33 y 34), con el mismo metodo ya refinado en el Video 10: medir el silencio natural con silencedetect fino y cortar en el CENTRO de ese silencio (nunca en su borde) para insertar solo el adicional necesario -- las 4 quedaron dentro de +-0.06s del objetivo. Se construyo la union real bloque9->bloque10 (pausa de 6s) con el mismo criterio (5.967s medido). Se verifico por alineacion que el ultimo 'Amen' del bloque 10 queda completo, sin corte. Se entregaron 2 MP3 sin musica: la apertura con la lectura de Isaias (100.702s) y la union 09-10 con el cierre completo (118.883s). Se registro para el montaje posterior: fundido musical breve tras el Amen final (en vez de 5-10 minutos de musica), vela encendida como imagen principal. No se genero el lote completo (bloques 02-08). Los Videos 7, 8, 9 y 10 permanecen intactos; canal.json no se modifico."
+    },
+    {
+      "fecha": "2026-11-30",
+      "evento": "Orlando escucho la narracion completa (830.746s), la aprobo, y autorizo el montaje audiovisual completo con 7 escenas (vela, biblia abierta, telefono, mesa familiar, cuaderno de gratitud, pesebre, habitacion en silencio, vuelta a la vela), cada una disparada por una frase concreta del guion, con musica suave bajo la voz y fundidos suaves. Se adjuntaron 4 imagenes nuevas (biblia, cuaderno, pesebre, habitacion), verificadas por contenido antes de nombrarlas. Se localizaron los 8 puntos de entrada: 5 coinciden con el inicio de un bloque en una frontera real ya medida (biblia tras la pausa interna del bloque 01, telefono/mesa/cuaderno/habitacion en las fronteras reales 03->04, 04->05, 06->07 y 09->10), 1 cae dentro del bloque 10 tras su segunda pausa interna (vuelta a la vela), y 1 cae a mitad de una frase dentro del bloque 09 sin pausa cercana (pesebre, localizado por caracter exacto en la alineacion). Se genero el loop de particulas (82/24s) una sola vez y la cama musical ducked de touching_moment.mp3 (siguiente en la rotacion libre del canal), ambas de la duracion exacta del video (835.698594s = narracion real decodificada + 5s de cola para el fundido breve). Se armaron los 8 clips de escena (imagen fija, sin zoom, acorde al preset nocturno vigente) y se encadenaron con fundidos cruzados de 3s mediante la formula de offsets acumulados ya usada en el Video 10, verificada con una comprobacion numerica antes de render. Render de una sola pasada (filtro de fondo + particulas superpuestas + mezcla de audio). Se verificaron por fotograma las 8 entradas de escena (todas correctas) y el cierre: fundido musical breve de 4s tras el ultimo Amen (de -27dB a -42dB, medido con volumedetect), sin fundido visual a negro -- mismo criterio que los Videos 9 y 10. Estructura MP4 revisada con lib/mp4.mjs: faststart correcto, primer fotograma llave en la muestra 1. Se genero el SRT (194 cues, 0 solapes), reconstruyendo con precision los desplazamientos de palabras en los 6 bloques con pausas internas corregidas a partir de mediciones nuevas (no de cifras ya redondeadas), con un primer intento que dejo sin desplazar la primera palabra tras una de las pausas del bloque 01 (corregido comparando contra el limite de alineacion real, no el de silencedetect). video_011_master.mp4: 835.7s, 1920x1080/30fps, 73.761.073 bytes, decodificacion limpia. No se hizo render completo de los Shorts ni se publico ni se programo nada. Los Videos 7, 8, 9 y 10 permanecen intactos; canal.json no se modifico."
     },
     {
       "fecha": "2026-11-29",
