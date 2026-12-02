@@ -1,0 +1,573 @@
+{
+  "short1": {
+    "plan": {
+      "desde": 5,
+      "hasta": 6,
+      "inicioEnVideo": 100.6835705,
+      "finEnVideo": 133.442041,
+      "entrada": 0.01847049999999939,
+      "salida": 0.9,
+      "disponibleAntes": 0.03694099999999878,
+      "disponibleDespues": 3.874200000000002,
+      "tramos": [
+        {
+          "tipo": "entrada",
+          "origen": 100.6835705,
+          "duracionOrigen": 0.01847049999999939,
+          "duracionDestino": 0.01847049999999939,
+          "destino": 0
+        },
+        {
+          "tipo": "voz",
+          "parrafo": 5,
+          "origen": 100.702041,
+          "duracionOrigen": 9.599999999999994,
+          "duracionDestino": 9.599999999999994,
+          "texto": "¿Llegas cansado a diciembre? Tal vez hoy hiciste todo lo urgente y, al acostarte, empezaste a pensar en lo que falta. Oremos.",
+          "destino": 0.01847049999999939
+        },
+        {
+          "tipo": "silencio",
+          "trasParrafo": 5,
+          "origen": 110.30204099999999,
+          "duracionOrigen": 0.8800000000000097,
+          "duracionDestino": 0.8800000000000097,
+          "recortadoDe": 0.8800000000000097,
+          "esInterludio": false,
+          "destino": 9.618470499999994
+        },
+        {
+          "tipo": "voz",
+          "parrafo": 6,
+          "origen": 111.182041,
+          "duracionOrigen": 21.359999999999985,
+          "duracionDestino": 21.359999999999985,
+          "texto": "Padre, gracias por lo que pude hacer hoy. Recibe las tareas que quedaron pendientes. Enséñame a distinguir lo que requiere mi atención de lo que puedo dejar para mañana. Al acercarse la Navidad, ayúdame a recordar con alegría que nos diste a Jesús. Concédeme descansar esta noche bajo tu cuidado. Amén.",
+          "destino": 10.498470500000003
+        },
+        {
+          "tipo": "salida",
+          "origen": 132.54204099999998,
+          "duracionOrigen": 0.9,
+          "duracionDestino": 0.9,
+          "destino": 31.85847049999999
+        },
+        {
+          "tipo": "cta",
+          "origen": 133.442041,
+          "duracionOrigen": 4,
+          "duracionDestino": 4,
+          "destino": 32.75847049999999
+        }
+      ],
+      "duracion": 36.75847049999999,
+      "segundosVoz": 30.95999999999998,
+      "segundosSilencio": 0.8800000000000097,
+      "ctaSegundos": 4,
+      "recortes": [],
+      "texto": [
+        {
+          "parrafo": 5,
+          "texto": "¿Llegas cansado a diciembre? Tal vez hoy hiciste todo lo urgente y, al acostarte, empezaste a pensar en lo que falta. Oremos."
+        },
+        {
+          "parrafo": 6,
+          "texto": "Padre, gracias por lo que pude hacer hoy. Recibe las tareas que quedaron pendientes. Enséñame a distinguir lo que requiere mi atención de lo que puedo dejar para mañana. Al acercarse la Navidad, ayúdame a recordar con alegría que nos diste a Jesús. Concédeme descansar esta noche bajo tu cuidado. Amén."
+        }
+      ]
+    },
+    "cues": [
+      {
+        "inicio": 0.01847049999999939,
+        "fin": 1.6984705000000062,
+        "lineas": [
+          "¿Llegas cansado a",
+          "diciembre?"
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 2.3384704999999926,
+        "fin": 5.0854704999999925,
+        "lineas": [
+          "Tal vez hoy hiciste todo",
+          "lo urgente y,"
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 5.111470500000003,
+        "fin": 8.538470499999995,
+        "lineas": [
+          "al acostarte, empezaste",
+          "a pensar en lo que falta."
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 8.978470499999993,
+        "fin": 13.938470500000001,
+        "lineas": [
+          "Oremos. Padre, gracias por",
+          "lo que pude hacer hoy."
+        ],
+        "tamano": 68
+      },
+      {
+        "inicio": 14.0184705,
+        "fin": 16.338470500000007,
+        "lineas": [
+          "Recibe las tareas que",
+          "quedaron pendientes."
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 16.818470499999997,
+        "fin": 22.058470500000006,
+        "lineas": [
+          "Enséñame a distinguir lo que",
+          "requiere mi atención de lo que",
+          "puedo dejar para mañana."
+        ],
+        "tamano": 60
+      },
+      {
+        "inicio": 22.41847049999999,
+        "fin": 27.3784705,
+        "lineas": [
+          "Al acercarse la Navidad,",
+          "ayúdame a recordar con",
+          "alegría que nos diste a Jesús."
+        ],
+        "tamano": 60
+      },
+      {
+        "inicio": 27.9384705,
+        "fin": 31.298470499999986,
+        "lineas": [
+          "Concédeme descansar esta",
+          "noche bajo tu cuidado."
+        ],
+        "tamano": 68
+      },
+      {
+        "inicio": 31.3784705,
+        "fin": 31.85847049999999,
+        "lineas": [
+          "Amén."
+        ],
+        "tamano": 76
+      }
+    ],
+    "gancho": {
+      "inicio": 0,
+      "fin": 4,
+      "lineas": [
+        "¿LLEGAS CANSADO",
+        "A DICIEMBRE?"
+      ],
+      "tamano": 96
+    },
+    "cta": {
+      "inicio": 32.75847049999999,
+      "fin": 36.75847049999999,
+      "lineas": [
+        "Mira la oración completa en",
+        "nuestro canal."
+      ],
+      "tamano": 62
+    },
+    "ass": "/home/user/primera-landing-page/estudio/proyectos/video_011/_generacion/shorts/short1.ass",
+    "problemas": [],
+    "separacion": {
+      "ok": false,
+      "hueco": 18,
+      "arriba": 149,
+      "abajo": 307,
+      "corte": 227,
+      "motivo": "en 2.00s solo quedan 18px entre el gancho y el subtitulo, hacen falta 120"
+    }
+  },
+  "short2": {
+    "plan": {
+      "desde": 9,
+      "hasta": 10,
+      "inicioEnVideo": 181.238368,
+      "finEnVideo": 214.65836800000002,
+      "entrada": 0.6,
+      "salida": 0.9,
+      "disponibleAntes": 181.838368,
+      "disponibleDespues": 4.872799999999984,
+      "tramos": [
+        {
+          "tipo": "entrada",
+          "origen": 181.238368,
+          "duracionOrigen": 0.6,
+          "duracionDestino": 0.6,
+          "destino": 0
+        },
+        {
+          "tipo": "voz",
+          "parrafo": 9,
+          "origen": 181.838368,
+          "duracionOrigen": 12.879999999999995,
+          "duracionDestino": 12.879999999999995,
+          "texto": "¿Qué te pesa cuando apagas la luz? Isaías dice que un pueblo que andaba en tinieblas vio una gran luz. Al acercarnos a la Navidad, recordamos a Jesús. Oremos.",
+          "destino": 0.6
+        },
+        {
+          "tipo": "silencio",
+          "trasParrafo": 9,
+          "origen": 194.718368,
+          "duracionOrigen": 0.8799999999999955,
+          "duracionDestino": 0.8799999999999955,
+          "recortadoDe": 0.8799999999999955,
+          "esInterludio": false,
+          "destino": 13.479999999999995
+        },
+        {
+          "tipo": "voz",
+          "parrafo": 10,
+          "origen": 195.598368,
+          "duracionOrigen": 18.160000000000025,
+          "duracionDestino": 18.160000000000025,
+          "texto": "Señor, esta noche te entrego lo que vuelve a mi mente cuando todo queda en silencio. Gracias por la esperanza que encuentro en Jesús. Acompáñame mientras descanso. Dame claridad para el próximo paso y calma para esperar el momento de darlo. Amén.",
+          "destino": 14.35999999999999
+        },
+        {
+          "tipo": "salida",
+          "origen": 213.75836800000002,
+          "duracionOrigen": 0.9,
+          "duracionDestino": 0.9,
+          "destino": 32.52000000000002
+        },
+        {
+          "tipo": "cta",
+          "origen": 214.65836800000002,
+          "duracionOrigen": 4,
+          "duracionDestino": 4,
+          "destino": 33.420000000000016
+        }
+      ],
+      "duracion": 37.420000000000016,
+      "segundosVoz": 31.04000000000002,
+      "segundosSilencio": 0.8799999999999955,
+      "ctaSegundos": 4,
+      "recortes": [],
+      "texto": [
+        {
+          "parrafo": 9,
+          "texto": "¿Qué te pesa cuando apagas la luz? Isaías dice que un pueblo que andaba en tinieblas vio una gran luz. Al acercarnos a la Navidad, recordamos a Jesús. Oremos."
+        },
+        {
+          "parrafo": 10,
+          "texto": "Señor, esta noche te entrego lo que vuelve a mi mente cuando todo queda en silencio. Gracias por la esperanza que encuentro en Jesús. Acompáñame mientras descanso. Dame claridad para el próximo paso y calma para esperar el momento de darlo. Amén."
+        }
+      ]
+    },
+    "cues": [
+      {
+        "inicio": 0.6,
+        "fin": 3.1200000000000103,
+        "lineas": [
+          "¿Qué te pesa cuando",
+          "apagas la luz?"
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 3.639999999999992,
+        "fin": 8.440000000000003,
+        "lineas": [
+          "Isaías dice que un pueblo que",
+          "andaba en tinieblas vio una",
+          "gran luz."
+        ],
+        "tamano": 60
+      },
+      {
+        "inicio": 8.759999999999996,
+        "fin": 12.35999999999999,
+        "lineas": [
+          "Al acercarnos a la Navidad,",
+          "recordamos a Jesús."
+        ],
+        "tamano": 68
+      },
+      {
+        "inicio": 12.840000000000009,
+        "fin": 17.372999999999998,
+        "lineas": [
+          "Oremos. Señor, esta noche",
+          "te entrego lo que vuelve a"
+        ],
+        "tamano": 68
+      },
+      {
+        "inicio": 17.400000000000013,
+        "fin": 19.880000000000003,
+        "lineas": [
+          "mi mente cuando todo",
+          "queda en silencio."
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 20.520000000000017,
+        "fin": 23.239999999999988,
+        "lineas": [
+          "Gracias por la esperanza",
+          "que encuentro en Jesús."
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 23.79999999999999,
+        "fin": 25.919999999999995,
+        "lineas": [
+          "Acompáñame mientras",
+          "descanso."
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 26.199999999999996,
+        "fin": 30.759999999999998,
+        "lineas": [
+          "Dame claridad para el próximo",
+          "paso y calma para esperar el",
+          "momento"
+        ],
+        "tamano": 60
+      },
+      {
+        "inicio": 30.79999999999999,
+        "fin": 32.52000000000002,
+        "lineas": [
+          "de darlo. Amén."
+        ],
+        "tamano": 76
+      }
+    ],
+    "gancho": {
+      "inicio": 0,
+      "fin": 4,
+      "lineas": [
+        "¿QUÉ TE PESA CUANDO",
+        "APAGAS LA LUZ?"
+      ],
+      "tamano": 80
+    },
+    "cta": {
+      "inicio": 33.420000000000016,
+      "fin": 37.420000000000016,
+      "lineas": [
+        "Mira la oración completa en",
+        "nuestro canal."
+      ],
+      "tamano": 62
+    },
+    "ass": "/home/user/primera-landing-page/estudio/proyectos/video_011/_generacion/shorts/short2.ass",
+    "problemas": [],
+    "separacion": {
+      "ok": true,
+      "hueco": 1190,
+      "arriba": 134,
+      "abajo": 1611,
+      "corte": 279,
+      "motivo": null
+    }
+  },
+  "short3": {
+    "plan": {
+      "desde": 14,
+      "hasta": 15,
+      "inicioEnVideo": 299.282,
+      "finEnVideo": 332.50199999999995,
+      "entrada": 0.3199999999999932,
+      "salida": 0.9,
+      "disponibleAntes": 0.6399999999999864,
+      "disponibleDespues": 4.353200000000015,
+      "tramos": [
+        {
+          "tipo": "entrada",
+          "origen": 299.282,
+          "duracionOrigen": 0.3199999999999932,
+          "duracionDestino": 0.3199999999999932,
+          "destino": 0
+        },
+        {
+          "tipo": "voz",
+          "parrafo": 14,
+          "origen": 299.602,
+          "duracionOrigen": 6.28000000000003,
+          "duracionDestino": 6.28000000000003,
+          "texto": "¿Te cuesta seguir esperando? Si esta noche todavía falta una respuesta, ora conmigo.",
+          "destino": 0.3199999999999932
+        },
+        {
+          "tipo": "silencio",
+          "trasParrafo": 14,
+          "origen": 305.882,
+          "duracionOrigen": 0.4399999999999977,
+          "duracionDestino": 0.4399999999999977,
+          "recortadoDe": 0.4399999999999977,
+          "esInterludio": false,
+          "destino": 6.600000000000023
+        },
+        {
+          "tipo": "voz",
+          "parrafo": 15,
+          "origen": 306.322,
+          "duracionOrigen": 25.279999999999973,
+          "duracionDestino": 25.279999999999973,
+          "texto": "Padre, tú sabes cuánto me importa lo que estoy esperando. Recibe mi inquietud. Si mañana puedo hacer algo, dame sabiduría para reconocerlo. Mientras llega ese momento, enséñame a confiar en ti. Gracias por Jesús, el Príncipe de Paz. Sostén mi esperanza mientras espero y concédeme descansar en tu cuidado esta noche. Amén.",
+          "destino": 7.0400000000000205
+        },
+        {
+          "tipo": "salida",
+          "origen": 331.602,
+          "duracionOrigen": 0.9,
+          "duracionDestino": 0.9,
+          "destino": 32.31999999999999
+        },
+        {
+          "tipo": "cta",
+          "origen": 332.50199999999995,
+          "duracionOrigen": 4,
+          "duracionDestino": 4,
+          "destino": 33.21999999999999
+        }
+      ],
+      "duracion": 37.21999999999999,
+      "segundosVoz": 31.560000000000002,
+      "segundosSilencio": 0.4399999999999977,
+      "ctaSegundos": 4,
+      "recortes": [],
+      "texto": [
+        {
+          "parrafo": 14,
+          "texto": "¿Te cuesta seguir esperando? Si esta noche todavía falta una respuesta, ora conmigo."
+        },
+        {
+          "parrafo": 15,
+          "texto": "Padre, tú sabes cuánto me importa lo que estoy esperando. Recibe mi inquietud. Si mañana puedo hacer algo, dame sabiduría para reconocerlo. Mientras llega ese momento, enséñame a confiar en ti. Gracias por Jesús, el Príncipe de Paz. Sostén mi esperanza mientras espero y concédeme descansar en tu cuidado esta noche. Amén."
+        }
+      ]
+    },
+    "cues": [
+      {
+        "inicio": 0.3199999999999932,
+        "fin": 2.079999999999984,
+        "lineas": [
+          "¿Te cuesta seguir",
+          "esperando?"
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 2.3999999999999773,
+        "fin": 5.360000000000014,
+        "lineas": [
+          "Si esta noche todavía",
+          "falta una respuesta,"
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 5.439999999999998,
+        "fin": 10.079999999999984,
+        "lineas": [
+          "ora conmigo. Padre, tú sabes",
+          "cuánto me importa lo que",
+          "estoy"
+        ],
+        "tamano": 60
+      },
+      {
+        "inicio": 10.160000000000025,
+        "fin": 12.95999999999998,
+        "lineas": [
+          "esperando. Recibe mi",
+          "inquietud."
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 13.28000000000003,
+        "fin": 17.439999999999998,
+        "lineas": [
+          "Si mañana puedo hacer algo,",
+          "dame sabiduría para",
+          "reconocerlo."
+        ],
+        "tamano": 60
+      },
+      {
+        "inicio": 17.75999999999999,
+        "fin": 21.19999999999999,
+        "lineas": [
+          "Mientras llega ese momento,",
+          "enséñame a confiar en ti."
+        ],
+        "tamano": 64
+      },
+      {
+        "inicio": 21.839999999999975,
+        "fin": 25.28000000000003,
+        "lineas": [
+          "Gracias por Jesús, el",
+          "Príncipe de Paz."
+        ],
+        "tamano": 76
+      },
+      {
+        "inicio": 25.360000000000014,
+        "fin": 30,
+        "lineas": [
+          "Sostén mi esperanza mientras",
+          "espero y concédeme descansar",
+          "en tu cuidado"
+        ],
+        "tamano": 60
+      },
+      {
+        "inicio": 30.120000000000005,
+        "fin": 32.31999999999999,
+        "lineas": [
+          "esta noche. Amén."
+        ],
+        "tamano": 76
+      }
+    ],
+    "gancho": {
+      "inicio": 0,
+      "fin": 4,
+      "lineas": [
+        "¿TE CUESTA SEGUIR",
+        "ESPERANDO?"
+      ],
+      "tamano": 96
+    },
+    "cta": {
+      "inicio": 33.21999999999999,
+      "fin": 37.21999999999999,
+      "lineas": [
+        "Mira la oración completa en",
+        "nuestro canal."
+      ],
+      "tamano": 62
+    },
+    "ass": "/home/user/primera-landing-page/estudio/proyectos/video_011/_generacion/shorts/short3.ass",
+    "problemas": [],
+    "separacion": {
+      "ok": true,
+      "hueco": 1164,
+      "arriba": 149,
+      "abajo": 1611,
+      "corte": 308,
+      "motivo": null
+    }
+  }
+}

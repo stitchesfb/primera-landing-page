@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voz,DejaVu Sans,76,&H00FFFFFF,&H00FFFFFF,&HC8000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,80,80,307,1
+Style: Cta,DejaVu Sans,62,&H00FFFFFF,&H00FFFFFF,&HC8000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,80,80,365,1
+Style: Gancho,DejaVu Sans,96,&H00FFFFFF,&H00FFFFFF,&HC8000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,80,80,134,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:02.08,Voz,,0,0,0,,{\fs76}¿Te cuesta seguir\Nesperando?
+Dialogue: 0,0:00:02.40,0:00:05.36,Voz,,0,0,0,,{\fs76}Si esta noche todavía\Nfalta una respuesta,
+Dialogue: 0,0:00:05.44,0:00:10.08,Voz,,0,0,0,,{\fs60}ora conmigo. Padre, tú sabes\Ncuánto me importa lo que\Nestoy
+Dialogue: 0,0:00:10.16,0:00:12.96,Voz,,0,0,0,,{\fs76}esperando. Recibe mi\Ninquietud.
+Dialogue: 0,0:00:13.28,0:00:17.44,Voz,,0,0,0,,{\fs60}Si mañana puedo hacer algo,\Ndame sabiduría para\Nreconocerlo.
+Dialogue: 0,0:00:17.76,0:00:21.20,Voz,,0,0,0,,{\fs64}Mientras llega ese momento,\Nenséñame a confiar en ti.
+Dialogue: 0,0:00:21.84,0:00:25.28,Voz,,0,0,0,,{\fs76}Gracias por Jesús, el\NPríncipe de Paz.
+Dialogue: 0,0:00:25.36,0:00:30.00,Voz,,0,0,0,,{\fs60}Sostén mi esperanza mientras\Nespero y concédeme descansar\Nen tu cuidado
+Dialogue: 0,0:00:30.12,0:00:32.32,Voz,,0,0,0,,{\fs76}esta noche. Amén.
+Dialogue: 0,0:00:00.00,0:00:04.00,Gancho,,0,0,0,,{\fad(0,350)\fs96}¿TE CUESTA SEGUIR\NESPERANDO?
+Dialogue: 0,0:00:33.22,0:00:37.22,Cta,,0,0,0,,{\fad(500,300)\fs62}Mira la oración completa en\Nnuestro canal.

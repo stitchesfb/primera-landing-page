@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voz,DejaVu Sans,76,&H00FFFFFF,&H00FFFFFF,&HC8000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,80,80,307,1
+Style: Cta,DejaVu Sans,62,&H00FFFFFF,&H00FFFFFF,&HC8000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,2,80,80,365,1
+Style: Gancho,DejaVu Sans,96,&H00FFFFFF,&H00FFFFFF,&HC8000000,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,80,80,134,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:01.70,Voz,,0,0,0,,{\fs76}¿Llegas cansado a\Ndiciembre?
+Dialogue: 0,0:00:02.34,0:00:05.09,Voz,,0,0,0,,{\fs76}Tal vez hoy hiciste todo\Nlo urgente y,
+Dialogue: 0,0:00:05.11,0:00:08.54,Voz,,0,0,0,,{\fs76}al acostarte, empezaste\Na pensar en lo que falta.
+Dialogue: 0,0:00:08.98,0:00:13.94,Voz,,0,0,0,,{\fs68}Oremos. Padre, gracias por\Nlo que pude hacer hoy.
+Dialogue: 0,0:00:14.02,0:00:16.34,Voz,,0,0,0,,{\fs76}Recibe las tareas que\Nquedaron pendientes.
+Dialogue: 0,0:00:16.82,0:00:22.06,Voz,,0,0,0,,{\fs60}Enséñame a distinguir lo que\Nrequiere mi atención de lo que\Npuedo dejar para mañana.
+Dialogue: 0,0:00:22.42,0:00:27.38,Voz,,0,0,0,,{\fs60}Al acercarse la Navidad,\Nayúdame a recordar con\Nalegría que nos diste a Jesús.
+Dialogue: 0,0:00:27.94,0:00:31.30,Voz,,0,0,0,,{\fs68}Concédeme descansar esta\Nnoche bajo tu cuidado.
+Dialogue: 0,0:00:31.38,0:00:31.86,Voz,,0,0,0,,{\fs76}Amén.
+Dialogue: 0,0:00:00.00,0:00:04.00,Gancho,,0,0,0,,{\fad(0,350)\fs96}¿LLEGAS CANSADO\NA DICIEMBRE?
+Dialogue: 0,0:00:32.76,0:00:36.76,Cta,,0,0,0,,{\fad(500,300)\fs62}Mira la oración completa en\Nnuestro canal.
