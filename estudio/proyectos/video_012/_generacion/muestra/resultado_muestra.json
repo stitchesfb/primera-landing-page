@@ -1,0 +1,37 @@
+{
+  "modelo": "eleven_v4",
+  "voice_id": "8mBRP99B2Ng2QwsJMFQl",
+  "ajustes": {
+    "speed": 1,
+    "stability": 0.5,
+    "similarity_boost": 0.75
+  },
+  "formato_salida": "mp3_44100_128",
+  "consumo_antes": 30756,
+  "consumo_despues": 31295,
+  "consumo_estable": true,
+  "segundos_esperados_estabilizacion": 15,
+  "delta_creditos_contador_suscripcion": 539,
+  "caracteres_totales_enviados": 3741,
+  "tarifa_real_observada": 0.14407912322908314,
+  "resultados": [
+    {
+      "numero": "01",
+      "caracteres": 1225,
+      "bytes": 1416924,
+      "texto_identico": true
+    },
+    {
+      "numero": "11",
+      "caracteres": 1280,
+      "bytes": 1487141,
+      "texto_identico": true
+    },
+    {
+      "numero": "12",
+      "caracteres": 1236,
+      "bytes": 1437404,
+      "texto_identico": true
+    }
+  ]
+}

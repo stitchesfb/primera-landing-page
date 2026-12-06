@@ -1,0 +1,103 @@
+{
+  "estado": "muestra_generada_pendiente_revision_de_orlando_y_autorizacion_del_lote",
+  "titulo_provisional": "¿Te sientes solo en estas fiestas? Oración para dormir en paz | Lucas 2",
+  "guion": {
+    "archivo": "estudio/proyectos/video_012/VIDEO_012_LUCAS_2_GUION.md",
+    "sha256": "501f15fe32287fce334bb2ee1a8acd40bcb9d62d607ac04aea33d7a7ba47fa96",
+    "estado": "Aprobado por Orlando. Verificado: el hash coincide con el declarado en el plan recibido."
+  },
+  "nota_alcance": "No existia ningun proyecto video_012 previo en el repositorio -- no hay bloques 'antiguos' que reutilizar. Se genero la muestra completa desde cero.",
+  "configuracion_de_voz": {
+    "modelo": "eleven_v4",
+    "voice_id": "8mBRP99B2Ng2QwsJMFQl",
+    "ajustes": { "stability": 0.5, "similarity_boost": 0.75, "speed": 1 },
+    "formato_salida": "mp3_44100_128",
+    "nota": "Confirmada contra canal.json antes de generar -- coincide exactamente con lo pedido, sin excepcion."
+  },
+  "plan_bloques_tts": {
+    "fecha": "2026-12-06",
+    "metodo": "Texto narrado extraido entre el separador '---' inicial y '## Marcadores para la edicion', excluyendo encabezados, marcadores entre corchetes y pausas. 64 parrafos narrados, verificados caracter por caracter contra la tabla de bloques del plan recibido: coinciden EXACTAMENTE los 12 bloques (incluido el total 17.796 caracteres). Los 3 archivos TXT de muestra (bloque_01, bloque_11, bloque_12) tambien se verificaron byte a byte identicos a mi propia extraccion.",
+    "total_bloques": 12,
+    "total_caracteres": 17796,
+    "bloques": [
+      { "bloque": "01", "parrafos": [1,5], "caracteres": 1225, "contenido": "Apertura y lectura de Lucas" },
+      { "bloque": "02", "parrafos": [6,11], "caracteres": 1701, "contenido": "Aplicacion de Lucas y Short 1", "short": 1 },
+      { "bloque": "03", "parrafos": [12,15], "caracteres": 1625, "contenido": "Familia en otro pais" },
+      { "bloque": "04", "parrafos": [16,19], "caracteres": 1571, "contenido": "Costumbres compartidas y primera oracion por el duelo" },
+      { "bloque": "05", "parrafos": [20,23], "caracteres": 1085, "contenido": "Duelo y soledad en compañia" },
+      { "bloque": "06", "parrafos": [24,28], "caracteres": 1545, "contenido": "Gratitud y Short 2", "short": 2 },
+      { "bloque": "07", "parrafos": [29,33], "caracteres": 1614, "contenido": "Gratitud cotidiana y la paz anunciada" },
+      { "bloque": "08", "parrafos": [34,38], "caracteres": 1820, "contenido": "Intercesion y noticia para todos" },
+      { "bloque": "09", "parrafos": [39,43], "caracteres": 1707, "contenido": "Lo que dejamos para mañana" },
+      { "bloque": "10", "parrafos": [44,47], "caracteres": 1387, "contenido": "La conversacion pendiente" },
+      { "bloque": "11", "parrafos": [48,52], "caracteres": 1280, "contenido": "Preparacion para descansar y Salmo 4:8" },
+      { "bloque": "12", "parrafos": [53,64], "caracteres": 1236, "contenido": "Short 3 y oracion final", "short": 3 }
+    ],
+    "pausas_objetivo": {
+      "entre_bloques_o_internas": "2->5s, 5->6s, 11->6s, 21->8s, 26->5s, 31->8s, 37->8s, 41->5s, 51->8s, 52->7s, 54->6s, 60->6s",
+      "metodo": "Medir el silencio natural que deja el modelo (silencedetect fino) y cortar en el CENTRO de ese silencio -- nunca en su borde -- insertando solo el silencio adicional necesario para llegar al objetivo. Mismo metodo ya usado en los Videos 10 y 11."
+    },
+    "shorts": [
+      { "id": "short1", "parrafos": [10,11] },
+      { "id": "short2", "parrafos": [25,26] },
+      { "id": "short3", "parrafos": [53,54] }
+    ]
+  },
+  "muestra_generada": {
+    "fecha": "2026-12-06",
+    "autorizado_por": "Orlando",
+    "bloques_generados": ["01", "11", "12"],
+    "texto_identico_al_enviado_en_los_3": true,
+    "consumo_real": {
+      "antes": 30756,
+      "despues": 31295,
+      "estable": true,
+      "delta_creditos": 539,
+      "caracteres_totales": 3741,
+      "tarifa_real_observada": 0.14407912322908314,
+      "nota": "Mas baja que la referencia de 0.44/caracter usada en la estimacion del plan recibido (basada en el Video 10). No hay explicacion verificable para la diferencia -- se reporta el dato real medido, sin asumir que se repetira igual en el lote completo. Ya se vio variacion similar en la muestra del Video 11 (0.208/caracter), que luego el lote completo corrigio a 0.44/caracter -- no se puede anticipar cual de los dos patrones seguira este video."
+    },
+    "correccion_de_pausas_internas": [
+      { "pausa_tras_parrafo": 2, "bloque": "01", "objetivo_s": 5, "natural_s": 1.013, "medido_resultado_s": 4.962 },
+      { "pausa_tras_parrafo": 51, "bloque": "11", "objetivo_s": 8, "natural_s": 0.745, "medido_resultado_s": 7.946 },
+      { "pausa_tras_parrafo": 54, "bloque": "12", "objetivo_s": 6, "natural_s": 1.050, "medido_resultado_s": 6.050 },
+      { "pausa_tras_parrafo": 60, "bloque": "12", "objetivo_s": 6, "natural_s": 0.647, "medido_resultado_s": 5.966 }
+    ],
+    "union_11_12": {
+      "pausa_tras_parrafo": 52,
+      "objetivo_s": 7,
+      "natural_s": 0.892,
+      "silencio_insertado_s": 6.108,
+      "medido_resultado_s": 7.013
+    },
+    "ritmo_medido": {
+      "caracteres_3_bloques": 3741,
+      "duracion_voz_pura_s": 271.052,
+      "caracteres_por_minuto": 828.11,
+      "nota": "Duracion de voz pura = duracion de cada bloque generado menos el silencio adicional insertado en cada uno (las pausas naturales del modelo quedan incluidas, solo se resta lo añadido)."
+    },
+    "estimacion_duracion_del_largo": {
+      "caracteres_totales_guion": 17796,
+      "minutos_de_voz_estimados": 21.49,
+      "minutos_con_pausas_estimados": 22.79,
+      "nota": "Con el ritmo medido en esta muestra (828 car/min), la estimacion queda por DEBAJO del objetivo editorial de 28-35 minutos declarado en el guion, y tambien por debajo del rango de 35-40 minutos que describe el perfil nocturno del canal. Senalado explicitamente para que Orlando decida: no se alargo nada por iniciativa propia."
+    },
+    "archivos_entregados": [
+      { "archivo": "estudio/proyectos/video_012/_generacion/muestra_entregable/video_012_muestra_apertura.mp3", "sha256": "6cf3532d828058da1f7cea6dbb6005e67d8a5571f4c470042a364f838fa5cac5", "duracion_segundos": 92.447347, "contenido": "Bloque 01 completo (apertura + lectura de Lucas 2:8-14), con su pausa interna corregida" },
+      { "archivo": "estudio/proyectos/video_012/_generacion/muestra_entregable/video_012_muestra_union_11_12_cierre.mp3", "sha256": "817ee5e33c5f18be5f96fca2585331e37fcc8296bddf4462d2670f32d585cf05", "duracion_segundos": 206.236735, "contenido": "Bloque 11 completo (con su pausa interna corregida) + pausa real de 7s + bloque 12 completo (Short 3 y cierre, con sus 2 pausas internas corregidas)" }
+    ],
+    "verificacion_amen_final": "Confirmado por alineacion que el bloque 12 termina en '...En el nombre de Jesus.\\n\\nAmen.'. Verificado con silencedetect fino en los ultimos segundos: sin corte abrupto, cola de silencio natural tras la ultima silaba.",
+    "archivo_resultado": "estudio/proyectos/video_012/_generacion/muestra/resultado_muestra.json"
+  },
+  "pendiente": [
+    "Revision de Orlando de la muestra (apertura del bloque 01; union 11-12 con el Salmo 4:8, el Short 3 y el cierre).",
+    "Autorizacion del lote completo (bloques 02-10).",
+    "Decision de Orlando sobre la duracion estimada (22.8 min con el ritmo medido, por debajo del objetivo editorial de 28-35 min)."
+  ],
+  "historial": [
+    {
+      "fecha": "2026-12-06",
+      "evento": "Primera tarea del Video 12. Orlando aprobo el guion revisado de Lucas 2 y autorizo generar la muestra (bloques 01, 11 y 12) con El Faraon/eleven_v4, siguiendo el plan de narracion recibido junto con el guion y 3 archivos TXT de bloques de muestra. Se verifico que no existe ningun proyecto video_012 previo en el repositorio -- no habia nada que reutilizar. Se verifico el hash del guion (coincide con el declarado: 501f15fe...) y se reextrajo el texto narrado de forma independiente: 64 parrafos, coincidencia EXACTA con la tabla de los 12 bloques del plan recibido (incluido el total de 17.796 caracteres) y con los 3 TXT de muestra (identicos byte a byte). Se confirmo la configuracion de voz contra canal.json antes de generar: coincide exactamente con lo pedido. Se generaron los 3 bloques (3.741 caracteres): texto alineado identico al enviado en los 3. Consumo real medido por el contador de suscripcion, estable: 539 creditos (0,144 creditos/caracter) -- notablemente mas bajo que la referencia de 0,44/caracter usada en la estimacion del plan, sin explicacion verificable, reportado tal cual. Se corrigieron las pausas internas que caian dentro de estos 3 bloques (tras los parrafos 2, 51, 54 y 60) y se construyo la pausa real de la frontera 11->12 (tras el parrafo 52, objetivo 7s) para el extracto de union -- las 5 quedaron dentro de +-0.09s del objetivo, mismo metodo ya refinado en los Videos 10 y 11 (medir el silencio natural, cortar en su centro, insertar solo el adicional necesario). Se verifico por alineacion y por silencedetect fino que el 'Amen' final del bloque 12 queda completo, sin corte. Se midio el ritmo real de la voz (828 caracteres/minuto, sobre la duracion de voz pura de los 3 bloques) y se proyecto la duracion del guion completo: aproximadamente 22.8 minutos con las pausas, por debajo del objetivo editorial de 28-35 minutos y del rango de 35-40 minutos del perfil nocturno del canal -- señalado explicitamente a Orlando, sin alargar nada por iniciativa propia. Se entregaron 2 MP3 sin musica: la apertura (bloque 01, 92.447s) y la union 11-12 con el Salmo 4:8, el Short 3 y el cierre completo (206.237s). No se genero el lote completo (bloques 02-10). Los Videos 7 a 11 permanecen intactos; canal.json no se modifico."
+    }
+  ]
+}
